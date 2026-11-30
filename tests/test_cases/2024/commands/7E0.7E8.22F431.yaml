@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F431
 test_cases:
 - expected_values:
-    MUSTANG_DIST_DTC_CLR: 4720
-  response: 7E80562F4311270
+    MUSTANG_DIST_DTC_CLR: 3701
+  response: 7E80562F4310E75
 - expected_values:
     MUSTANG_DIST_DTC_CLR: 4864
   response: 7E80562F4311300
