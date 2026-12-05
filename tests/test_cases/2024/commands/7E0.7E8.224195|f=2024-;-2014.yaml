@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.224195|f=2024-;-2014
 test_cases:
 - expected_values:
-    MUSTANG_DTE_DISP: 113.2
-  response: 7E805624195046C
+    MUSTANG_DTE_DISP: 111.5
+  response: 7E805624195045B
 - expected_values:
     MUSTANG_DTE_DISP: 230.2
   response: 7E80562419508FE
