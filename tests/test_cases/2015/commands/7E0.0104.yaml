@@ -4,5 +4,5 @@ test_cases:
     LOAD_PCT: 4.70588
   response: 7E80341040C
 - expected_values:
-    LOAD_PCT: 86.66667
-  response: 7E8034104DD
+    LOAD_PCT: 99.60784
+  response: 7E8034104FE

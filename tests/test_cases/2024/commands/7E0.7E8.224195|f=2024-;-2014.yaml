@@ -4,11 +4,11 @@ test_cases:
     MUSTANG_DTE_DISP: 111.5
   response: 7E805624195045B
 - expected_values:
+    MUSTANG_DTE_DISP: 179.2
+  response: '7E8056241950700'
+- expected_values:
     MUSTANG_DTE_DISP: 230.2
   response: 7E80562419508FE
-- expected_values:
-    MUSTANG_DTE_DISP: 230.4
-  response: '7E8056241950900'
 - expected_values:
     MUSTANG_DTE_DISP: 512.2
   response: '7E8056241951402'
