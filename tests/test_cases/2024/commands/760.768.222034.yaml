@@ -1,0 +1,11 @@
+command_id: 760.768.222034
+test_cases:
+- expected_values:
+    MUSTANG_BRK_HYD_KPA: 0
+  response: '768056220340000'
+- expected_values:
+    MUSTANG_BRK_HYD_KPA: 66.6
+  response: '768056220340002'
+- expected_values:
+    MUSTANG_BRK_HYD_KPA: 732.6
+  response: '768056220340016'
