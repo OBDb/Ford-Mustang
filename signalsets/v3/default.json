@@ -97,7 +97,7 @@
   ]},
 { "hdr": "726", "rax": "72E", "cmd": {"22": "4028"}, "freq": 10, "dbgfilter": { "to": 2014, "years": [2017, 2018, 2020, 2021, 2022, 2023], "from": 2027 },
   "signals": [
-    {"id": "MUSTANG_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Battery charge"}
+    {"id": "MUSTANG_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Battery charge", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "726", "rax": "72E", "cmd": {"22": "4029"}, "freq": 10, "filter": { "to": 2023 }, "dbgfilter": { "to": 2014, "years": [2017, 2018], "from": 2020 },
   "signals": [
