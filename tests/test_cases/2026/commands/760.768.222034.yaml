@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     MUSTANG_BRK_HYD_KPA: 0
   response: '768056220340000'
+- expected_values:
+    MUSTANG_BRK_HYD_KPA: 1431.9
+  response: 76805622034002B
