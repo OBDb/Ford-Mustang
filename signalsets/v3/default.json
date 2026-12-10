@@ -182,11 +182,11 @@
   "signals": [
     {"id": "MUSTANG_BCM_STEER_ANG_ACT", "path": "Engine", "fmt": { "len": 16, "max": 5773, "min": -780, "div": 10, "add": -780, "unit": "degrees" }, "name": "Steering angle from the body module, actual value"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2034"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2034"}, "freq": 1, "dbgfilter": { "to": 2023, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "MUSTANG_BRK_HYD_KPA", "path": "Brakes", "fmt": { "len": 16, "max": 30000, "mul": 333, "div": 10, "unit": "kilopascal" }, "name": "Brake fluid line hydraulic pressure"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2823"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2823"}, "freq": 1, "dbgfilter": { "to": 2023, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "MUSTANG_BRK_PDL_PCT", "path": "Brakes", "fmt": { "len": 16, "max": 100, "min": -10, "div": 100, "sign": true, "unit": "percent" }, "name": "Brake pedal position"}
   ]},
@@ -672,7 +672,7 @@
   "signals": [
     {"id": "MUSTANG_TRANSFER_CASE_FLUID_T", "path": "Engine", "fmt": { "len": 16, "max": 2047.9375, "min": -2048, "div": 16, "sign": true, "unit": "celsius" }, "name": "Transfer case fluid temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0914"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0914"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025], "from": 2027 },
   "signals": [
     {"id": "MUSTANG_APP1_V", "path": "Control", "fmt": { "len": 16, "max": 5, "div": 1024, "unit": "volts" }, "name": "Accelerator pedal position sensor 1 voltage"}
   ]},
