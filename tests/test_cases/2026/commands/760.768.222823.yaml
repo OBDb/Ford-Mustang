@@ -1,0 +1,17 @@
+command_id: 760.768.222823
+test_cases:
+- expected_values:
+    MUSTANG_BRK_PDL_PCT: 0
+  response: '768056228230000'
+- expected_values:
+    MUSTANG_BRK_PDL_PCT: 0.87
+  response: '768056228230057'
+- expected_values:
+    MUSTANG_BRK_PDL_PCT: 0.89
+  response: '768056228230059'
+- expected_values:
+    MUSTANG_BRK_PDL_PCT: 0.94
+  response: 76805622823005E
+- expected_values:
+    MUSTANG_BRK_PDL_PCT: 1.02
+  response: '768056228230066'
