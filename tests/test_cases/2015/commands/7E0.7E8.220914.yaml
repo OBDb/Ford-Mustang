@@ -7,8 +7,8 @@ test_cases:
     MUSTANG_APP1_V: 1.25
   response: '7E8056209140500'
 - expected_values:
-    MUSTANG_APP1_V: 1.49805
-  response: 7E80562091405FE
+    MUSTANG_APP1_V: 1.49902
+  response: 7E80562091405FF
 - expected_values:
     MUSTANG_APP1_V: 2.11914
   response: 7E805620914087A
