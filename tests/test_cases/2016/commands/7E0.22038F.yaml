@@ -1,8 +1,8 @@
 command_id: 7E0.22038F
 test_cases:
 - expected_values:
-    '[ECU] ECT': 36.09375
-  response: 7E80562038F0906
+    '[ECU] ECT': 22.51562
+  response: 7E80562038F05A1
 - expected_values:
     '[ECU] ECT': 71.98438
   response: 7E80562038F11FF
