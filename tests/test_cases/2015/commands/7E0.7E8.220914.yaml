@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    MUSTANG_APP1_V: 0.76074
+  response: 7E805620914030B
+- expected_values:
+    MUSTANG_APP1_V: 1.25
+  response: '7E8056209140500'
+- expected_values:
+    MUSTANG_APP1_V: 1.49805
+  response: 7E80562091405FE
+- expected_values:
+    MUSTANG_APP1_V: 2.11914
+  response: 7E805620914087A
