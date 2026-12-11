@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22033D|f=-2023
+test_cases:
+- expected_values:
+    MUSTANG_MASS_AIRFLOW_SENS: 669.25
+  response: 7E80562033D0A75
+- expected_values:
+    MUSTANG_MASS_AIRFLOW_SENS: 2559
+  response: 7E80562033D27FC
+- expected_values:
+    MUSTANG_MASS_AIRFLOW_SENS: 3012.5
+  response: 7E80562033D2F12
+- expected_values:
+    MUSTANG_MASS_AIRFLOW_SENS: 6927.75
+  response: 7E80562033D6C3F
