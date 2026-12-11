@@ -4,5 +4,5 @@ test_cases:
     '[ECU] AAT Sensor V': 2.67351
   response: 7E8056203BA0223
 - expected_values:
-    '[ECU] AAT Sensor V': 3.44086
-  response: 7E8056203BA02C0
+    '[ECU] AAT Sensor V': 3.71945
+  response: 7E8056203BA02F9
