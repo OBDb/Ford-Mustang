@@ -13,5 +13,5 @@ test_cases:
     MUSTANG_ODO: 246784
   response: 7E80662DD0103C400
 - expected_values:
-    MUSTANG_ODO: 252672
-  response: 7E80662DD0103DB00
+    MUSTANG_ODO: 252928
+  response: 7E80662DD0103DC00
