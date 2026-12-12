@@ -1,8 +1,11 @@
 command_id: 726.72E.222816
 test_cases:
 - expected_values:
-    MUSTANG_TP_RLO: 27.25
-  response: '72E056228160221'
+    MUSTANG_TP_RLO: 25
+  response: 72E0562281601F4
+- expected_values:
+    MUSTANG_TP_RLO: 25.6
+  response: '72E056228160200'
 - expected_values:
     MUSTANG_TP_RLO: 38.3
   response: 72E0562281602FE
