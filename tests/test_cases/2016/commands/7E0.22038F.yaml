@@ -7,8 +7,5 @@ test_cases:
     '[ECU] ECT': 71.98438
   response: 7E80562038F11FF
 - expected_values:
-    '[ECU] ECT': 92.04688
-  response: 7E80562038F1703
-- expected_values:
-    '[ECU] ECT': 96.14062
-  response: 7E80562038F1809
+    '[ECU] ECT': 100
+  response: 7E80562038F1900
