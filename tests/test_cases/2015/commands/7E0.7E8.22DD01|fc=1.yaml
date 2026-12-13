@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22DD01|fc=1
 test_cases:
 - expected_values:
+    MUSTANG_ODO: 187547
+  response: 7E80662DD0102DC9B
+- expected_values:
     MUSTANG_ODO: 216031
   response: 7E80662DD01034BDF
 - expected_values:
@@ -9,6 +12,3 @@ test_cases:
 - expected_values:
     MUSTANG_ODO: 216576
   response: 7E80662DD01034E00
-- expected_values:
-    MUSTANG_ODO: 219648
-  response: 7E80662DD01035A00
