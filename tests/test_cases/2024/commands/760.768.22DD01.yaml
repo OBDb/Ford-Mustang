@@ -4,8 +4,11 @@ test_cases:
     MUSTANG_ABS_ODO: 9529
   response: 7680662DD01002539
 - expected_values:
-    MUSTANG_ABS_ODO: 27183
-  response: 7680662DD01006A2F
+    MUSTANG_ABS_ODO: 27391
+  response: 7680662DD01006AFF
+- expected_values:
+    MUSTANG_ABS_ODO: 27392
+  response: 7680662DD01006B00
 - expected_values:
     MUSTANG_ABS_ODO: 67241
   response: 7680662DD010106A9
