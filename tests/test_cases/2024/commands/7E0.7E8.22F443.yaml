@@ -4,6 +4,11 @@ test_cases:
     MUSTANG_ENG_LOAD_ACT: 0
   response: 7E80562F4430000
 - expected_values:
+    MUSTANG_ENG_LOAD_ACT: 28.23529
+  response: |-
+    7E80562F4430046
+    7E80562F4430048
+- expected_values:
     MUSTANG_ENG_LOAD_ACT: 96.07843
   response: 7E80562F44300F5
 - expected_values:
