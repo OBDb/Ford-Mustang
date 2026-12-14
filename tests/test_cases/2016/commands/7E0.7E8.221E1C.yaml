@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221E1C
 test_cases:
 - expected_values:
-    MUSTANG_TOT_7E0: 18.9375
-  response: 7E805621E1C012F
+    MUSTANG_TOT_7E0: 18.4375
+  response: 7E805621E1C0127
 - expected_values:
     MUSTANG_TOT_7E0: 47.9375
   response: 7E805621E1C02FF
