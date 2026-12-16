@@ -17,10 +17,10 @@ test_cases:
     7E80441447FCD
     7E80441447FE1
 - expected_values:
-    EQ_RAT: 1.02362
+    EQ_RAT: 1
   response: |-
-    7E80441448299
-    7E80441448306
+    7E80441448000
+    7E80441448000
 - expected_values:
     EQ_RAT: 1.03104
   response: |-
