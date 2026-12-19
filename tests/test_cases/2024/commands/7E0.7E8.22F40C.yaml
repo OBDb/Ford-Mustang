@@ -9,8 +9,8 @@ test_cases:
     7E80562F40C09B1
     7E80562F40C09C2
 - expected_values:
-    MUSTANG_RPM: 1407.75
-  response: 7E80562F40C15FF
+    MUSTANG_RPM: 1279.75
+  response: 7E80562F40C13FF
 - expected_values:
     MUSTANG_RPM: 5632.75
   response: 7E80562F40C5803
