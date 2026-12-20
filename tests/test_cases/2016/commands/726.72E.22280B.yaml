@@ -31,6 +31,11 @@ test_cases:
     72E100C62280B60680B
     72E21DF023A4646C000
 - expected_values:
+    MUSTANG_TYRE_T: 17
+  response: |-
+    72E100C62280B606E7A
+    72E219A02443905A400
+- expected_values:
     MUSTANG_TYRE_T: 24
   response: |-
     72E100C62280B606E7A
@@ -40,11 +45,6 @@ test_cases:
   response: |-
     72E100C62280B606E7A
     72E219A0285234BE100
-- expected_values:
-    MUSTANG_TYRE_T: 31
-  response: |-
-    72E100C62280B606E7A
-    72E219A028A47460100
 - expected_values:
     MUSTANG_TYRE_T: 32
   response: |-
