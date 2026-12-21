@@ -1,6 +1,9 @@
 command_id: 726.72E.224028
 test_cases:
 - expected_values:
+    MUSTANG_BATT_SOC: 59
+  response: 72E046240283B
+- expected_values:
     MUSTANG_BATT_SOC: 60
   response: 72E046240283C
 - expected_values:
