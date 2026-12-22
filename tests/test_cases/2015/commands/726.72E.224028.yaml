@@ -4,6 +4,9 @@ test_cases:
     MUSTANG_BATT_SOC: 77
   response: 72E046240284D
 - expected_values:
+    MUSTANG_BATT_SOC: 78
+  response: 72E046240284E
+- expected_values:
     MUSTANG_BATT_SOC: 80
   response: '72E0462402850'
 - expected_values:
