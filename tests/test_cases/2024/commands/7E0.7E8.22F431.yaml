@@ -10,5 +10,10 @@ test_cases:
     MUSTANG_DIST_DTC_CLR: 5119
   response: 7E80562F43113FF
 - expected_values:
+    MUSTANG_DIST_DTC_CLR: 25122
+  response: |-
+    7E80562F4316221
+    7E80562F4316222
+- expected_values:
     MUSTANG_DIST_DTC_CLR: 65535
   response: 7E80562F431FFFF
