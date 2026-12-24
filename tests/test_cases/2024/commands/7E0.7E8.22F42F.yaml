@@ -4,5 +4,10 @@ test_cases:
     MUSTANG_FLI_7E0: 0
   response: 7E80462F42F00
 - expected_values:
+    MUSTANG_FLI_7E0: 89.01961
+  response: |-
+    7E80462F42FE3
+    7E80462F42FE3
+- expected_values:
     MUSTANG_FLI_7E0: 100
   response: 7E80462F42FFF
