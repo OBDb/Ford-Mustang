@@ -1,8 +1,8 @@
 command_id: 726.72E.222815
 test_cases:
 - expected_values:
-    MUSTANG_TP_RRO: 24.75
-  response: 72E0562281501EF
+    MUSTANG_TP_RRO: 24.65
+  response: 72E0562281501ED
 - expected_values:
     MUSTANG_TP_RRO: 25.55
   response: 72E0562281501FF
