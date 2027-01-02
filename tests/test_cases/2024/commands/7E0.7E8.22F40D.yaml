@@ -4,5 +4,10 @@ test_cases:
     MUSTANG_VSS: 0
   response: 7E80462F40D00
 - expected_values:
+    MUSTANG_VSS: 15
+  response: |-
+    7E80462F40D0F
+    7E80462F40D0F
+- expected_values:
     MUSTANG_VSS: 221
   response: 7E80462F40DDD
